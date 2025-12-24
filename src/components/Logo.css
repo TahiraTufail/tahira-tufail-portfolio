@@ -1,0 +1,40 @@
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #fff;
+    position: relative;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    padding: 5px 0;
+}
+
+.logo-signature::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #d4af37;
+    /* Gold accent */
+    transform: scaleX(0.5);
+    transform-origin: left;
+    transition: transform 0.3s;
+}
+
+.logo-container:hover .logo-signature::after {
+    transform: scaleX(1);
+}
+
+/* Adjustments for when inside Navbar */
+
+/* Adjustments for Footer */
+.footer-logo-col .logo-signature {
+    font-size: 42px;
+}

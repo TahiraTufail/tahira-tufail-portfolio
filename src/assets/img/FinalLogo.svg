@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="80" viewBox="0 0 200 80">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;display=swap');
+      .logo-text {
+        font-family: 'Dancing Script', cursive;
+        font-size: 42px;
+        fill: #fff;
+        font-weight: 700;
+      }
+      .logo-underline {
+        stroke: #d4af37;
+        stroke-width: 2;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <text x="10" y="50" class="logo-text">Tahira.</text>
+  <line x1="10" y1="58" x2="110" y2="58" class="logo-underline" />
+</svg>
